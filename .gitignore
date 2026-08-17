@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.toast
+.cache
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+*.sqlite3
+db.sqlite3
+instance/
+.webassets-cache
+.scrapy
+robots.txt
+backend/db.sqlite3
+backend/**/__pycache__/
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/.next/
+.next/
+out/
+build/
+dist/
+
+# Misc
+.DS_Store
+*.pem
+cookies.txt
+.env*
+.vercel
